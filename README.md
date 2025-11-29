@@ -1,0 +1,2 @@
+# priyanaka
+Operatiors evolution 
